@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_warning.xml
+    Full-screen warning shown when a suspicious redirect chain
+    is detected. Dark theme to maximise legibility.
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- ── Shield / warning icon placeholder ─── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚠"
+            android:textSize="64sp"
+            android:paddingTop="32dp"
+            android:paddingBottom="8dp" />
+
+        <!-- ── Headline ─────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/warning_title"
+            android:textColor="@color/accent_orange"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="24dp" />
+
+        <!-- ── Risk Score label ──────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_risk_score"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:letterSpacing="0.1" />
+
+        <!-- ── Risk Score value ──────────────────── -->
+        <TextView
+            android:id="@+id/tvRiskScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0.0"
+            android:textColor="@color/accent_orange"
+            android:textSize="56sp"
+            android:textStyle="bold"
+            android:paddingBottom="24dp" />
+
+        <!-- ── Divider ────────────────────────────── -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider"
+            android:layout_marginBottom="16dp" />
+
+        <!-- ── Chain label ───────────────────────── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_redirect_chain"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp"
+            android:paddingBottom="8dp" />
+
+        <!-- ── Chain content ─────────────────────── -->
+        <TextView
+            android:id="@+id/tvRedirectChain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/bg_card"
+            android:padding="14dp"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp"
+            android:lineSpacingExtra="6dp"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="32dp" />
+
+        <!-- ── Leave Page (primary CTA) ─────────── -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLeave"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/btn_leave"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:backgroundTint="@color/btn_danger"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_marginBottom="12dp" />
+
+        <!-- ── Continue Anyway (secondary) ──────── -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnContinue"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/btn_continue"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            app:backgroundTint="@color/btn_neutral"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_marginBottom="24dp" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,61 @@
+##########################################################
+# WebHawk – Android project .gitignore
+##########################################################
+
+# ── Gradle ───────────────────────────────────────────────
+.gradle/
+build/
+**/build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# ── Android Studio / IntelliJ ────────────────────────────
+*.iml
+.idea/
+*.ipr
+*.iws
+out/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ── Local machine properties (contains SDK path) ─────────
+local.properties
+
+# ── Firebase secrets – NEVER commit these ────────────────
+google-services.json
+/app/google-services.json
+
+# ── Key stores / signing configs ─────────────────────────
+*.jks
+*.keystore
+keystore.properties
+release.properties
+
+# ── OS cruft ─────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ── Lint reports ─────────────────────────────────────────
+lint-results*.xml
+lint-results*.html
+
+# ── Test results ─────────────────────────────────────────
+test-results/
+**/test-results/
+
+# ── ProGuard mapping (keep ONLY for release archives) ─────
+# Uncomment the next line if you store mappings externally
+# /app/mapping.txt

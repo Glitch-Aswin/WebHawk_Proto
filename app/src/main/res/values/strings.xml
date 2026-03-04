@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name -->
+    <string name="app_name">WebHawk</string>
+
+    <!-- Accessibility service -->
+    <string name="accessibility_service_label">WebHawk – URL Monitor</string>
+    <string name="accessibility_service_description">
+        WebHawk watches for suspicious browser redirect chains in real time.
+        No page content or personal data is ever collected or transmitted
+        without your explicit consent.
+    </string>
+
+    <!-- Warning screen -->
+    <string name="warning_title">Suspicious Redirect Chain Detected</string>
+    <string name="label_risk_score">Risk Score</string>
+    <string name="label_redirect_chain">Redirect Chain</string>
+    <string name="btn_leave">Leave Page</string>
+    <string name="btn_continue">Continue Anyway</string>
+</resources>

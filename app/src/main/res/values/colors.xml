@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ── Brand / accent ────────────────────── -->
+    <color name="accent_orange">#FF6B35</color>
+    <color name="accent_orange_dark">#CC4A1A</color>
+
+    <!-- ── Backgrounds ──────────────────────── -->
+    <color name="bg_dark">#1A1A2E</color>
+    <color name="bg_card">#252540</color>
+
+    <!-- ── Text ─────────────────────────────── -->
+    <color name="text_primary">#F0F0F0</color>
+    <color name="text_secondary">#9090AA</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- ── Buttons ───────────────────────────── -->
+    <color name="btn_danger">#E74C3C</color>
+    <color name="btn_neutral">#3A3A50</color>
+
+    <!-- ── Misc ──────────────────────────────── -->
+    <color name="divider">#333355</color>
+</resources>

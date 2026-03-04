@@ -1,0 +1,37 @@
+{
+  "_comment": "TEMPLATE ONLY – replace with your real google-services.json from the Firebase Console.",
+  "_instructions": [
+    "1. Go to https://console.firebase.google.com/",
+    "2. Create (or open) your project.",
+    "3. Add an Android app with package name: com.webhawk.app",
+    "4. Download google-services.json and place it at  app/google-services.json",
+    "5. Enable Cloud Firestore in your Firebase project.",
+    "6. NEVER commit the real google-services.json to version control."
+  ],
+  "project_info": {
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "project_id": "YOUR_PROJECT_ID",
+    "storage_bucket": "YOUR_PROJECT_ID.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:YOUR_PROJECT_NUMBER:android:XXXXXXXXXXXXXXXX",
+        "android_client_info": {
+          "package_name": "com.webhawk.app"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "YOUR_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
